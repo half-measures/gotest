@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protected Area</title>
+    <!-- Load Tailwind CSS for quick styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    'sans': ['Inter', 'sans-serif'],
+                },
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white p-12 rounded-lg shadow-lg text-center w-full max-w-lg">
+            
+            <h1 class="text-4xl font-bold text-green-600 mb-4">
+                Access Granted!
+            </h1>
+            
+            <p class="text-gray-700 text-lg mb-8">
+                Welcome to the protected part of the application. You are successfully logged in.
+            </p>
+
+            <!-- 
+                This link points to the /logout endpoint.
+                The Go server will catch this, clear the cookie,
+                and redirect back to the login page.
+            -->
+            <a href="/logout" class="inline-block bg-gray-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50 transition-colors duration-200">
+                Log Out
+            </a>
+        </div>
+    </div>
+</body>
+</html>
